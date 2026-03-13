@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Escapes - Travel & Tourism</title>
+    <link rel="stylesheet" href="../assets/css/city-escapes.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">ExploreWorld</div>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="categories.html">Categories</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- City Escapes Destinations Section -->
+    <section class="city-destinations">
+        <h2>City Escapes Destinations</h2>
+
+        <div class="destination-category">
+            <h3>National Destinations</h3>
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <img src="assets\images\mumbai.png" alt="Mumbai">
+                    <h4>Mumbai</h4>
+                    <p>The city that never sleeps, full of life and vibrancy.</p>
+                </div>
+                <div class="destination-card">
+                    <img src="assets\images\delhi.png" alt="Delhi">
+                    <h4>Delhi</h4>
+                    <p>Rich in history, culture, and delicious food.</p>
+                </div>
+                <div class="destination-card">
+                    <img src="assets\images\bangolre.png" alt="Bangalore">
+                    <h4>Bangalore</h4>
+                    <p>The Silicon Valley of India, offering modern and cultural experiences.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="destination-category">
+            <h3>International Destinations</h3>
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <img src="assets\images\new york.png" alt="New York">
+                    <h4>New York</h4>
+                    <p>The city that never sleeps, with iconic landmarks everywhere.</p>
+                </div>
+                <div class="destination-card">
+                    <img src="../assets/images/paris.jpg" alt="Paris">
+                    <h4>Paris</h4>
+                    <p>The city of love, home to the Eiffel Tower and rich art history.</p>
+                </div>
+                <div class="destination-card">
+                    <img src="../assets/images/tokyo.jpg" alt="Tokyo">
+                    <h4>Tokyo</h4>
+                    <p>A perfect blend of modern technology and deep-rooted traditions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <h2>Book Your City Escape</h2>
+        <form class="booking-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <label for="destination">Choose Destination</label>
+                <select id="destination">
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="bangalore">Bangalore</option>
+                    <option value="newyork">New York</option>
+                    <option value="paris">Paris</option>
+                    <option value="tokyo">Tokyo</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Book Now</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 ExploreWorld. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Travel - ExploreWorld</title>
+    <link rel="stylesheet" href="../assets/css/adventure.css">
+    <script src="../assets/js/adventure.js" defer></script>
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="container">
+        <div class="logo">ExploreWorld</div>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="categories.html">Categories</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="menu-toggle">☰</div>
+    </div>
+</header>
+
+<!-- Adventure Destinations Section -->
+<section class="adventure-destinations">
+    <h2>Adventure Destinations</h2>
+    
+    <!-- National Destinations -->
+    <div class="destination-category">
+        <h3>National Destinations</h3>
+        <div class="destination-grid">
+            <div class="destination-card">
+                <img src="assets\images\rishikesh.png" alt="Rishikesh">
+                <h4>Rishikesh, India</h4>
+                <p>Experience the thrill of white-water rafting and bungee jumping.</p>
+            </div>
+            <div class="destination-card">
+                <img src="assets\images\manali.png" alt="Manali">
+                <h4>Manali, India</h4>
+                <p>Perfect for skiing, paragliding, and trekking.</p>
+            </div>
+            <div class="destination-card">
+                <img src="assets\images\ladakh.png" alt="Ladakh">
+                <h4>Ladakh, India</h4>
+                <p>Explore rugged terrains, mountain biking, and trekking in the Himalayas.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- International Destinations -->
+    <div class="destination-category">
+        <h3>International Destinations</h3>
+        <div class="destination-grid">
+            <div class="destination-card">
+                <img src="assets\images\Queenstown, New Zealand.png" alt="Queenstown">
+                <h4>Queenstown, New Zealand</h4>
+                <p>Home to skydiving, bungee jumping, and jet boating.</p>
+            </div>
+            <div class="destination-card">
+                <img src="assets\images\switchwrland.png" alt="Interlaken">
+                <h4>Interlaken, Switzerland</h4>
+                <p>Perfect for skydiving, canyoning, and skiing.</p>
+            </div>
+            <div class="destination-card">
+                <img src="assets\images\cpe town.png" alt="Cape Town">
+                <h4>Cape Town, South Africa</h4>
+                <p>Shark cage diving, hiking, and extreme sports.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section class="booking-section">
+    <h2>Book Your Adventure</h2>
+    <form class="booking-form">
+        <div class="form-group">
+            <input type="text" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+            <input type="email" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+            <input type="date" required>
+        </div>
+        <div class="form-group">
+            <select required>
+                <option value="" disabled selected>Select Destination</option>
+                <option value="Rishikesh">Rishikesh, India</option>
+                <option value="Manali">Manali, India</option>
+                <option value="Ladakh">Ladakh, India</option>
+                <option value="Queenstown">Queenstown, New Zealand</option>
+                <option value="Interlaken">Interlaken, Switzerland</option>
+                <option value="Cape Town">Cape Town, South Africa</option>
+            </select>
+        </div>
+        <button type="submit" class="btn">Book Now</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2025 ExploreWorld. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

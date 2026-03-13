@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountains Travel - ExploreWorld</title>
+    <link rel="stylesheet" href="../assets/css/mountains.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">ExploreWorld</div>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="categories.html">Categories</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mountains Destinations Section -->
+    <section class="mountains-destinations">
+        <h2>Mountains Destinations</h2>
+        
+        <div class="destination-category">
+            <h3>National</h3>
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <img src="assets\images\himalaya.png" alt="Himalayas">
+                    <h4>Himalayas</h4>
+                    <p>Experience the breathtaking beauty of the Himalayas.</p>
+                </div>
+                <div class="destination-card">
+                    <img src="assets\images\western ghats.png" alt="Western Ghats">
+                    <h4>Western Ghats</h4>
+                    <p>A UNESCO heritage site full of greenery and waterfalls.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="destination-category">
+            <h3>International</h3>
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <img src="assets\images\alps.png" alt="Alps">
+                    <h4>Alps</h4>
+                    <p>Explore the snow-capped peaks of the European Alps.</p>
+                </div>
+                <div class="destination-card">
+                    <img src="assets\images\rock.png" alt="Rocky Mountains">
+                    <h4>Rocky Mountains</h4>
+                    <p>A paradise for hikers and adventure seekers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <h2>Book Your Mountain Trip</h2>
+        <form class="booking-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="form-group">
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <label for="destination">Choose Destination</label>
+                <select id="destination" required>
+                    <option value="himalayas">Himalayas</option>
+                    <option value="western_ghats">Western Ghats</option>
+                    <option value="alps">Alps</option>
+                    <option value="rocky_mountains">Rocky Mountains</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Book Now</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 ExploreWorld. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

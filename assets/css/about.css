@@ -1,0 +1,253 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header {
+    background-color: #004aad;
+    color: #fff;
+    padding: 10px 20px;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header .logo {
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navbar {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 5px;
+}
+
+.navbar a:hover {
+    background-color: #003580;
+}
+
+/* Hamburger Menu for Mobile */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 28px;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    .navbar {
+        display: none;
+        flex-direction: column;
+        background-color: #004aad;
+        position: absolute;
+        top: 60px;
+        width: 100%;
+        left: 0;
+        z-index: 99;
+    }
+    .navbar a {
+        border-bottom: 1px solid #003580;
+    }
+    .navbar-active {
+        display: flex;
+    }
+}
+
+.toggle-active {
+    transform: rotate(90deg);
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('../images/heroabout.png');
+    background-size: cover;
+    background-position: center;
+    padding: 200px 20px 250px;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.hero h1 {
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #ddd;
+}
+
+.hero .btn {
+    background-color: #f97316;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.hero .btn:hover {
+    background-color: #ea580c;
+}
+
+/* About Us Section */
+.about-us {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.about-us h2 {
+    margin-bottom: 20px;
+    color: #004aad;
+}
+
+.about-us p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #555;
+}
+
+/* Meet Our Team Section */
+.team {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.team h2 {
+    color: #004aad;
+    margin-bottom: 20px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.team-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+}
+
+.team-card img {
+    width: 150px; /* Adjust as needed */
+    height: 150px; /* Adjust as needed */
+    object-fit: cover;
+    border-radius: 50%; /* Makes the images circular */
+    border: 3px solid #fff; /* Adds a border for a neat look */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.team-card h3 {
+    margin-bottom: 5px;
+    color: #004aad;
+}
+
+.team-card p {
+    color: #555;
+}
+
+/* Footer */
+.footer {
+    background-color: #004aad;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    position: relative;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.footer .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer .social-icons img {
+    width: 24px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.footer .social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+    background-color: #f97316;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none;
+    transition: background 0.3s;
+}
+
+.back-to-top:hover {
+    background-color: #ea580c;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .hero {
+        padding: 150px 20px;
+    }
+    .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}
+    
